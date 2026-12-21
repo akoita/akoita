@@ -72,10 +72,10 @@
   </tr>
   <tr>
     <td width="50%" valign="top">
-      <h3><a href="https://github.com/akoita/fusion-prime-core">fusion-prime-core</a></h3>
-      Fusion Prime Core implementation.
+      <h3><a href="https://github.com/akoita/lendprint">lendprint</a></h3>
+      Read-only risk desk for on-chain lending markets: what the price rests on, who can change it, whether you can exit. Every answer cites the chain read behind it. Ships with the isolated lending market it was built on.
       <br><br>
-      <sub>Solidity · Smart contracts</sub>
+      <sub>Solidity · Foundry · Python · DeFi risk</sub>
     </td>
     <td width="50%" valign="top">
       <h3><a href="https://github.com/akoita/defi-risk-copilot">defi-risk-copilot</a></h3>
