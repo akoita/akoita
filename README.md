@@ -14,29 +14,29 @@
   <tr>
     <td width="50%" valign="top">
       <h3><a href="https://github.com/akoita/agent-toolkit">agent-toolkit</a></h3>
-      Cross-platform agent skills, workers, and future plugin packages for Claude Code and Codex.
+      Agent skills and plugins for Claude Code and Codex: orchestration, a seven-skill security suite, documentation and planning. Most skills also run in Agent Forge.
       <br><br>
-      <sub>Claude Code · Codex · AI agents · Developer workflow</sub>
+      <sub>Claude Code · Codex · Agent Forge · Security</sub>
     </td>
     <td width="50%" valign="top">
       <h3><a href="https://github.com/akoita/resonate">resonate</a></h3>
-      Machine-first audio licensing API for agentic commerce and x402-powered stem checkout.
+      Music platform for independent artists and the pros who license their music: fan-funded Shows, licensed stems and Remix Studio. Agents buy over MCP and x402, always through a priced quote and a signed receipt.
       <br><br>
-      <sub>TypeScript · Audio · x402</sub>
+      <sub>TypeScript · NestJS · Solidity · MCP · x402</sub>
     </td>
   </tr>
   <tr>
     <td width="50%" valign="top">
       <h3><a href="https://github.com/akoita/draft-loop">draft-loop</a></h3>
-      Local-first evaluator–optimizer loop for evidence-grounded CV crafting, with cross-provider critique and human approval.
+      Job-specific CVs grounded in your own evidence: one AI drafts, another critiques, you approve. Private beta, by invitation.
       <br><br>
       <sub>TypeScript · Agentic AI · Anthropic + OpenAI · Electron</sub>
     </td>
     <td width="50%" valign="top">
       <h3><a href="https://github.com/akoita/agent-forge">agent-forge</a></h3>
-      Sandboxed AI coding-agent runtime for autonomous code changes, with isolated Docker-based tool execution.
+      Open, self-hostable framework for AI agents whose results are verified before a task counts as done: each patch is graded by your own check on a clean checkout. Powers an agentic coding Studio, agentic apps and multi-agent systems.
       <br><br>
-      <sub>Python · AI agents · Developer tools</sub>
+      <sub>Python · AI agents · Sandboxing · Developer tools</sub>
     </td>
   </tr>
   <tr>
